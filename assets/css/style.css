@@ -248,6 +248,27 @@ a:hover { color: var(--text); }
 }
 .hero-badge svg { width: 16px; height: 16px; }
 
+/* ---------- JamHooks launch band (home) ---------- */
+
+/* Colours of jamhooks.com, so the band stands apart from the Ruijs IT orange */
+.launch { background: #003033; color: #fff; }
+
+.launch-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 32px;
+  padding-top: 26px;
+  padding-bottom: 26px;
+}
+.launch-inner > div { flex: 1 1 340px; }
+.launch h2 { margin: 0 0 4px; font-size: 1.5rem; }
+.launch p { max-width: 62ch; margin: 0; color: #a9c5c4; }
+
+.btn-launch { background: #ff5252; color: #001a1c; }
+.btn-launch:hover { background: #ff7070; color: #001a1c; }
+
 /* ---------- Sections ---------- */
 
 .section { padding: clamp(40px, 5.5vw, 64px) 0; }
@@ -334,6 +355,8 @@ a:hover { color: var(--text); }
 .page-hero .tag { margin: 0 0 14px; color: var(--orange); }
 .card .tag { position: absolute; top: 32px; right: 22px; margin: 0; }
 
+.tag-live, .page-hero .tag-live { background: #12734a; color: #fff; }
+
 .card-more {
   margin-top: auto;
   color: var(--orange-ink);
@@ -396,12 +419,19 @@ a:hover { color: var(--text); }
 
 .company-details {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  grid-template-columns: 1fr;
   gap: 12px 24px;
   margin: 16px 0 0;
   padding: 18px 20px;
   border: 1px dashed var(--border);
   border-radius: var(--radius);
+}
+/* Column counts leave room for the IBAN, which can't wrap */
+@media (min-width: 600px) {
+  .company-details { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1060px) {
+  .company-details { grid-template-columns: repeat(4, 1fr); }
 }
 .company-details div { display: flex; flex-direction: column; }
 .company-details dt { color: var(--text-muted); font-size: .8125rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
