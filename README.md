@@ -14,6 +14,7 @@ diensten/flowfuse-node-red.html    Service page: FlowFuse & Node-RED
 diensten/jamhooks.html             Product page: JamHooks
 diensten/pbx-manager.html          Product page: PBX Manager
 diensten/3cx-voip-support.html     Redirect to 3cx.html, keeps old links working
+DESIGN.md                          Design guide: fonts, colours and a starter for product pages
 assets/css/style.css               All styling (colours and sizes as variables at the top)
 assets/js/main.js                  Language switch, mobile menu, phone menu drawing, screenshot tabs
 assets/js/i18n.js                  English translations
