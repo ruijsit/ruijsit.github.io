@@ -13,8 +13,9 @@ diensten/talkdesk.html             Service page: Talkdesk
 diensten/jambonz.html              Service page: Jambonz
 diensten/flowfuse-node-red.html    Service page: FlowFuse & Node-RED
 assets/css/style.css               All styling (colours and sizes as variables at the top)
-assets/js/main.js                  Language switch, mobile menu, screenshot tabs
+assets/js/main.js                  Language switch, mobile menu, phone menu drawing, screenshot tabs
 assets/js/i18n.js                  English translations
+assets/fonts/                      Barlow font files (self-hosted, OFL licence)
 assets/img/, assets/logo/          Images and logo (og-image.jpg = social sharing preview)
 404.html                           "Page not found" page (served by GitHub Pages)
 robots.txt, sitemap.xml            For search engines
@@ -33,7 +34,7 @@ The chosen language is remembered in the visitor's browser. A link with `?lang=e
 
 1. Copy an existing page in `diensten/` and change its content.
 2. Update the `<head>`: title, description, canonical URL, `og:` tags and the JSON-LD block.
-3. Add a card to the `#diensten` section in `index.html`.
+3. Add a row to the `#diensten` list in `index.html`.
 4. Add the page to the footer links on every page and to `sitemap.xml`.
 5. Add the English texts to `i18n.js`.
 

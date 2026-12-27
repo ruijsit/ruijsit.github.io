@@ -2,7 +2,7 @@
    Ruijs IT - site script
    - Language switch (NL/EN). Dutch text lives in the HTML, English text in
      assets/js/i18n.js. Elements are linked by their data-i18n key.
-   - Mobile menu, screenshot tabs, footer year.
+   - Mobile menu, phone menu drawing, screenshot tabs, footer year.
    ========================================================================== */
 
 (function () {
@@ -109,6 +109,35 @@
       }
     });
   }
+
+  /* ---------- Phone menu drawing (home) ---------- */
+
+  document.querySelectorAll("[data-callflow]").forEach(function (root) {
+    var call = root.querySelector(".cf-call");
+    var options = root.querySelectorAll("[data-press]");
+
+    function press(route) {
+      root.setAttribute("data-route", route);
+      options.forEach(function (el) {
+        if (el.hasAttribute("aria-pressed")) {
+          el.setAttribute("aria-pressed", String(el.getAttribute("data-press") === route));
+        }
+      });
+      // Restart the travelling dot
+      call.style.animation = "none";
+      call.getBoundingClientRect();
+      call.style.animation = "";
+    }
+
+    options.forEach(function (el) {
+      el.addEventListener("click", function () { press(el.getAttribute("data-press")); });
+      el.addEventListener("keydown", function (e) {
+        if (e.key !== "Enter" && e.key !== " ") return;
+        e.preventDefault();
+        press(el.getAttribute("data-press"));
+      });
+    });
+  });
 
   /* ---------- Tabs (screenshots) ---------- */
 

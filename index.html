@@ -6,7 +6,7 @@
   <title data-i18n="home.title">Ruijs IT - 3CX- en VoIP-specialist voor zakelijke telefonie</title>
   <meta name="description" content="Ruijs IT uit Vlaardingen helpt bedrijven en 3CX-resellers met VoIP en zakelijke telefonie: 3CX-support, PBX Manager, Talkdesk, Jambonz en Node-RED/FlowFuse." data-i18n-content="home.meta">
   <link rel="canonical" href="https://ruijsit.nl/">
-  <meta name="theme-color" content="#15181d">
+  <meta name="theme-color" content="#ffffff">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Ruijs IT">
@@ -95,7 +95,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top">
-        <img src="assets/logo/logo-white-v1.svg" alt="Ruijs IT" width="113" height="28">
+        <img src="assets/logo/logo-dark-v1.svg" alt="Ruijs IT" width="113" height="28">
       </a>
 
       <nav class="site-nav" id="site-nav" aria-label="Hoofdmenu" data-i18n-aria-label="nav.label">
@@ -122,13 +122,69 @@
 
     <!-- Hero -->
     <section class="hero">
-      <div class="container">
-        <h1 data-i18n="hero.title">Uw engineer voor <span class="accent">bedrijfstelefonie</span></h1>
-        <p class="lead" data-i18n="hero.lead">Ruijs IT is gespecialiseerd in advies, implementatie en beheer van VoIP-systemen. Wij nemen de zorg voor de juiste oplossing uit handen, zodat u zich niet bezig hoeft te houden met de onderliggende techniek.</p>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="#diensten" data-i18n="hero.ctaServices">Bekijk onze diensten</a>
-          <a class="btn btn-outline" href="#contact" data-i18n="hero.ctaContact">Neem contact op</a>
+      <div class="container hero-inner">
+        <div>
+          <h1 data-i18n="hero.title">Uw engineer voor bedrijfstelefonie</h1>
+          <p class="lead" data-i18n="hero.lead">Ruijs IT is gespecialiseerd in advies, implementatie en beheer van VoIP-systemen. Wij nemen de zorg voor de juiste oplossing uit handen, zodat u zich niet bezig hoeft te houden met de onderliggende techniek.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#diensten" data-i18n="hero.ctaServices">Bekijk onze diensten</a>
+            <a class="btn btn-outline" href="#contact" data-i18n="hero.ctaContact">Neem contact op</a>
+          </div>
         </div>
+
+        <figure class="callflow" data-callflow data-route="2">
+          <svg viewBox="0 0 480 430" role="group" aria-label="Voorbeeld van een keuzemenu" data-i18n-aria-label="hero.flowLabel">
+            <path class="cf-line cf-r1" d="M300 209H322Q340 209 340 191V78Q340 60 358 60H380"/>
+            <path class="cf-line cf-r3" d="M300 209H322Q340 209 340 227V340Q340 358 358 358H380"/>
+            <path class="cf-line cf-r2" d="M300 209H384"/>
+            <path class="cf-line cf-in" d="M80 209H155"/>
+            <circle class="cf-call" r="9"/>
+
+            <rect class="cf-ink" x="6" y="132" width="82" height="154" rx="11"/>
+            <rect class="cf-paper" x="13" y="146" width="68" height="122"/>
+            <circle class="cf-ink" cx="47" cy="182" r="11"/>
+            <path class="cf-ink" d="M27 216a20 18 0 0 1 40 0z"/>
+            <rect x="22" y="238" width="50" height="18" rx="9" fill="#12734a"/>
+            <text x="47" y="311" data-i18n="hero.flowCaller">Beller</text>
+
+            <rect class="cf-ink" x="150" y="112" width="150" height="194" rx="5"/>
+            <g class="cf-key cf-k1" data-press="1"><rect x="163" y="125" width="36" height="36" rx="3"/><text x="181" y="151">1</text></g>
+            <g class="cf-key cf-k2" data-press="2"><rect x="207" y="125" width="36" height="36" rx="3"/><text x="225" y="151">2</text></g>
+            <g class="cf-key cf-k3" data-press="3"><rect x="251" y="125" width="36" height="36" rx="3"/><text x="269" y="151">3</text></g>
+            <g class="cf-idle">
+              <rect x="163" y="169" width="36" height="36" rx="3"/>
+              <rect x="207" y="169" width="36" height="36" rx="3"/>
+              <rect x="251" y="169" width="36" height="36" rx="3"/>
+              <rect x="163" y="213" width="36" height="36" rx="3"/>
+              <rect x="207" y="213" width="36" height="36" rx="3"/>
+              <rect x="251" y="213" width="36" height="36" rx="3"/>
+              <rect x="163" y="257" width="36" height="36" rx="3"/>
+              <rect x="207" y="257" width="36" height="36" rx="3"/>
+              <rect x="251" y="257" width="36" height="36" rx="3"/>
+            </g>
+            <text x="225" y="331" data-i18n="hero.flowMenu">Keuzemenu</text>
+
+            <g class="cf-dest cf-d1" data-press="1" role="button" tabindex="0" aria-pressed="false" aria-label="Toets 1: naar verkoop" data-i18n-aria-label="hero.flowAria1">
+              <rect class="cf-hit" x="368" y="10" width="112" height="116"/>
+              <g class="cf-object" transform="translate(380 26)"><rect class="cf-ink" width="90" height="68" rx="5"/><rect class="cf-ink" x="4" y="-5" width="22" height="78" rx="8"/><path d="M29 4V64" stroke="#f7941d" stroke-width="2"/><rect class="cf-paper" x="34" y="8" width="46" height="23"/><rect class="cf-paper" x="34" y="38" width="12" height="5"/><rect class="cf-paper" x="51" y="38" width="12" height="5"/><rect class="cf-paper" x="68" y="38" width="12" height="5"/><rect class="cf-paper" x="34" y="47" width="12" height="5"/><rect class="cf-paper" x="51" y="47" width="12" height="5"/><rect class="cf-paper" x="68" y="47" width="12" height="5"/><rect class="cf-paper" x="34" y="56" width="12" height="5"/><rect class="cf-paper" x="51" y="56" width="12" height="5"/><rect class="cf-paper" x="68" y="56" width="12" height="5"/></g>
+              <path class="cf-stroke cf-ring" d="M392 14q33 -14 66 0"/>
+              <text x="425" y="125" data-i18n="hero.flow1">1 Verkoop</text>
+            </g>
+            <g class="cf-dest cf-d2" data-press="2" role="button" tabindex="0" aria-pressed="true" aria-label="Toets 2: naar support" data-i18n-aria-label="hero.flowAria2">
+              <rect class="cf-hit" x="368" y="159" width="112" height="116"/>
+              <g class="cf-object" transform="translate(380 175)"><path class="cf-stroke" stroke-width="9" d="M17 42V38a28 28 0 0 1 56 0V42"/><rect class="cf-ink" x="7" y="36" width="20" height="30" rx="6"/><rect class="cf-ink" x="63" y="36" width="20" height="30" rx="6"/><path class="cf-stroke" stroke-width="5" d="M73 62q0 10 -12 10H50"/><rect class="cf-ink" x="38" y="67" width="16" height="10" rx="5"/></g>
+              <path class="cf-stroke cf-ring" d="M392 163q33 -14 66 0"/>
+              <text x="425" y="276" data-i18n="hero.flow2">2 Support</text>
+            </g>
+            <g class="cf-dest cf-d3" data-press="3" role="button" tabindex="0" aria-pressed="false" aria-label="Toets 3: naar voicemail" data-i18n-aria-label="hero.flowAria3">
+              <rect class="cf-hit" x="368" y="308" width="112" height="116"/>
+              <g class="cf-object" transform="translate(380 324)"><rect class="cf-ink" y="4" width="90" height="60" rx="5"/><rect class="cf-paper" x="9" y="13" width="72" height="34"/><circle class="cf-ink" cx="27" cy="30" r="11"/><circle class="cf-ink" cx="63" cy="30" r="11"/><path class="cf-stroke" stroke-width="3" d="M27 41H63"/><circle class="cf-paper" cx="27" cy="30" r="4"/><circle class="cf-paper" cx="63" cy="30" r="4"/><path stroke="#fff" stroke-width="3" d="M30 56H60"/></g>
+              <path class="cf-stroke cf-ring" d="M392 312q33 -14 66 0"/>
+              <text x="425" y="421" data-i18n="hero.flow3">3 Voicemail</text>
+            </g>
+          </svg>
+          <figcaption data-i18n="hero.flowHint">Druk op 1, 2 of 3 en volg het gesprek.</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -147,68 +203,38 @@
     <section class="section" id="diensten" aria-labelledby="diensten-title">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow" data-i18n="nav.services">Diensten</span>
           <h2 id="diensten-title" data-i18n="services.title">Waarmee kunnen wij u helpen?</h2>
           <p data-i18n="services.intro">Van 3CX en contactcenters tot voice-AI en automatisering: wij helpen u met telefonie en alles wat daaraan gekoppeld is.</p>
         </div>
 
-        <div class="cards">
-          <article class="card">
-            <div class="card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></svg>
-            </div>
+        <ul class="services">
+          <li class="service">
             <h3><a href="diensten/3cx-voip-support.html" data-i18n="support.title">3CX &amp; VoIP-support</a></h3>
             <p data-i18n="services.support">Hulp bij het installeren, configureren en beheren van 3CX-centrales, het afhandelen van VoIP-tickets voor 3CX-resellers en antwoord op al uw vragen over zakelijke telefonie.</p>
-            <span class="card-more" aria-hidden="true"><span data-i18n="services.more">Meer informatie</span> →</span>
-          </article>
-
-          <article class="card">
-            <div class="card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><path d="M7 12l3-3 2.5 2.5L17 7"/></svg>
-            </div>
-            <span class="tag" data-i18n="pbx.status">In ontwikkeling</span>
+          </li>
+          <li class="service">
             <h3><a href="diensten/pbx-manager.html">PBX Manager</a></h3>
             <p data-i18n="services.pbx">Een app om al uw 3CX-servers vanuit één plek te beheren en te monitoren, self-hosted in uw eigen infrastructuur.</p>
-            <span class="card-more" aria-hidden="true"><span data-i18n="services.more">Meer informatie</span> →</span>
-          </article>
-
-          <article class="card">
-            <div class="card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="3" width="8" height="4" rx="1"/><path d="M12 7v4M5 11h14M5 11v5M12 11v5M19 11v5"/><circle cx="5" cy="18" r="2"/><circle cx="12" cy="18" r="2"/><circle cx="19" cy="18" r="2"/></svg>
-            </div>
-            <span class="tag tag-live">Live</span>
+            <span class="tag" data-i18n="pbx.status">In ontwikkeling</span>
+          </li>
+          <li class="service">
             <h3><a href="diensten/jamhooks.html">JamHooks</a></h3>
             <p data-i18n="services.jamhooks">Een visuele call flow designer voor Jambonz, zoals Node-RED en de 3CX Call Flow Designer. Bouw eenvoudig uw call flows en IVR's.</p>
-            <span class="card-more" aria-hidden="true"><span data-i18n="services.more">Meer informatie</span> →</span>
-          </article>
-
-          <article class="card">
-            <div class="card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><path d="M4 15a2 2 0 0 1 2-2h1v6H6a2 2 0 0 1-2-2z"/><path d="M20 15a2 2 0 0 0-2-2h-1v6h1a2 2 0 0 0 2-2z"/><path d="M18 19c0 1.5-1.5 2.5-4 2.5h-1"/></svg>
-            </div>
+            <span class="tag tag-live">Live</span>
+          </li>
+          <li class="service">
             <h3><a href="diensten/talkdesk.html">Talkdesk</a></h3>
             <p data-i18n="services.talkdesk">AI-gedreven cloud contactcenter voor klantcontact via telefoon en digitale kanalen.</p>
-            <span class="card-more" aria-hidden="true"><span data-i18n="services.more">Meer informatie</span> →</span>
-          </article>
-
-          <article class="card">
-            <div class="card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11v2M7 8v8M11 4v16M15 7v10M19 10v4"/></svg>
-            </div>
+          </li>
+          <li class="service">
             <h3><a href="diensten/jambonz.html">Jambonz</a></h3>
             <p data-i18n="services.jambonz">Open source platform voor programmeerbare telefonie en voice-AI. Wij helpen met configuratie en support.</p>
-            <span class="card-more" aria-hidden="true"><span data-i18n="services.more">Meer informatie</span> →</span>
-          </article>
-
-          <article class="card">
-            <div class="card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="7" height="5" rx="1.5"/><rect x="15" y="15" width="7" height="5" rx="1.5"/><path d="M9 6.5c4 0 2 11 6 11"/></svg>
-            </div>
+          </li>
+          <li class="service">
             <h3><a href="diensten/flowfuse-node-red.html">FlowFuse &amp; Node-RED</a></h3>
             <p data-i18n="services.flowfuse">Systemen koppelen en processen automatiseren met visuele flows, van eerste test tot productie.</p>
-            <span class="card-more" aria-hidden="true"><span data-i18n="services.more">Meer informatie</span> →</span>
-          </article>
-        </div>
+          </li>
+        </ul>
       </div>
     </section>
 
@@ -216,7 +242,6 @@
     <section class="section section-alt" id="over-ons" aria-labelledby="over-ons-title">
       <div class="container split">
         <div>
-          <span class="eyebrow" data-i18n="nav.about">Over ons</span>
           <h2 id="over-ons-title" data-i18n="about.title">Specialist in VoIP en 3CX</h2>
           <p data-i18n="about.text">Ruijs IT is opgericht op 13 juli 2022 door <a href="https://www.linkedin.com/in/wesleyruijsbroek" target="_blank" rel="noopener">Wesley Ruijsbroek</a> en specialiseert zich in advies, implementatie en beheer van VoIP-systemen. Sinds februari 2020 zijn we officieel gecertificeerd als 3CX Advanced Engineer.</p>
           <p data-i18n="about.follow">Volg ons ook op social media:</p>
@@ -242,7 +267,6 @@
     <section class="section" id="contact" aria-labelledby="contact-title">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Contact</span>
           <h2 id="contact-title" data-i18n="contact.title">Neem contact op</h2>
           <p data-i18n="contact.intro">Vragen of interesse in een van onze diensten? We helpen u graag verder.</p>
         </div>
@@ -250,21 +274,18 @@
         <div class="contact-grid">
           <div class="contact-item">
             <div class="label">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
               Support
             </div>
             <a href="mailto:support@ruijsit.nl">support@ruijsit.nl</a>
           </div>
           <div class="contact-item">
             <div class="label">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg>
               <span data-i18n="contact.billing">Facturatie</span>
             </div>
             <a href="mailto:invoice@ruijsit.nl">invoice@ruijsit.nl</a>
           </div>
           <div class="contact-item">
             <div class="label">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
               <span data-i18n="contact.phone">Telefoon</span>
             </div>
             <a href="tel:+31103220365" data-i18n="contact.phoneNumber">010 32 20 365</a><br>
@@ -272,7 +293,6 @@
           </div>
           <div class="contact-item">
             <div class="label">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
               <span data-i18n="contact.address">Adres</span>
             </div>
             <a href="https://www.google.nl/maps/place/Westhavenkade+86,+3133+AV+Vlaardingen" target="_blank" rel="noopener">Westhavenkade 86<br>3133 AV Vlaardingen</a>
